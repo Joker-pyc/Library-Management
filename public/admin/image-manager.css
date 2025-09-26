@@ -1,0 +1,135 @@
+/* Image Manager Styles */
+.image-manager {
+    margin-bottom: 30px;
+}
+
+/* Image grid */
+.image-grid {
+    min-height: 200px;
+}
+
+/* Image card styles */
+.image-card {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+    border: 2px solid transparent;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.image-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.image-card.selected {
+    border-color: #0d6efd;
+}
+
+.card-img-container {
+    position: relative;
+    padding-top: 150%;
+    /* 2:3 aspect ratio for book covers */
+    overflow: hidden;
+    background-color: #222;
+}
+
+.card-img-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-card:hover .card-img-container img {
+    transform: scale(1.05);
+}
+
+/* List view styles */
+.list-thumbnail {
+    position: relative;
+    width: 50px;
+    height: 75px;
+    overflow: hidden;
+}
+
+.list-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Image upload form */
+.file-preview {
+    text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-img-container {
+        padding-top: 100%;
+        /* Square aspect ratio on mobile */
+    }
+}
+
+/* Loading and error states */
+.image-grid .spinner-border {
+    width: 3rem;
+    height: 3rem;
+    margin: 2rem auto;
+    display: block;
+}
+
+/* Lazy loading effect */
+.card-img-top {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.card-img-top.loaded {
+    opacity: 1;
+}
+
+/* Animation for upload and delete operations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.image-card.new-upload {
+    animation: fadeIn 1s;
+}
+
+/* Tooltip styles */
+.image-tooltip {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    z-index: 100;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+/* Image preview container */
+#image-preview img {
+    max-height: 300px;
+    width: auto;
+    max-width: 100%;
+}
+
+/* Toast notification */
+#image-manager-toast {
+    min-width: 300px;
+}

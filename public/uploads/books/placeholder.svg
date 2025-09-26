@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="340" viewBox="0 0 240 340">
+  <rect width="240" height="340" fill="#f0f0f0"/>
+  <rect x="10" y="10" width="220" height="320" fill="#e0e0e0" rx="5" ry="5"/>
+  <g transform="translate(120, 160)">
+    <path d="M-40,-50 L40,-50 L40,50 L-40,50 Z" fill="#d0d0d0"/>
+    <g fill="#a0a0a0">
+      <path d="M-30,-40 L30,-40 L30,-30 L-30,-30 Z"/>
+      <path d="M-30,-20 L30,-20 L30,-10 L-30,-10 Z"/>
+      <path d="M-30,0 L30,0 L30,10 L-30,10 Z"/>
+      <path d="M-30,20 L20,20 L20,30 L-30,30 Z"/>
+    </g>
+  </g>
+  <text x="120" y="240" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#606060">Book Cover</text>
+</svg> 
